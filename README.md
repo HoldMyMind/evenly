@@ -12,6 +12,9 @@
   <a href="https://evenly-smoky.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-evenly--smoky.vercel.app-19a24a?style=for-the-badge" alt="Live Demo" />
   </a>
+  <a href="https://github.com/HoldMyMind/evenly/releases/latest">
+    <img src="https://img.shields.io/badge/Android%20APK-Download%20Latest-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+  </a>
   <a href="https://ko-fi.com/devivyn">
     <img src="https://img.shields.io/badge/Ko--fi-Support%20Ivyn-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi" />
   </a>
@@ -29,6 +32,7 @@
 Split shared expenses effortlessly. Local-first, multilingual (EN / VI / 中文), minimal transfers, live exchange rates, receipts, read-only share links, and VietQR / international payment QR codes.
 
 👉 **Try Evenly now:** https://evenly-smoky.vercel.app/
+📱 **Download Android APK:** https://github.com/HoldMyMind/evenly/releases/latest
 
 No sign-up required. All bills stay locally in your browser unless you export or share them.
 
@@ -69,6 +73,7 @@ npm run build
 Chia chi phí chung gọn gàng. Ưu tiên lưu trên máy (local-first), hỗ trợ 3 ngôn ngữ (EN / VI / 中文), tối ưu số lần chuyển tiền, đổi tỷ giá thực tế, xuất hóa đơn ảnh/PDF, link chia sẻ chỉ-xem và mã VietQR / QR quốc tế.
 
 👉 **Dùng thử ngay:** https://evenly-smoky.vercel.app/
+📱 **Tải APK cho Android:** https://github.com/HoldMyMind/evenly/releases/latest
 
 Không cần đăng ký tài khoản. Mọi hóa đơn được lưu ngay trên trình duyệt của bạn, trừ khi bạn tự xuất file hoặc chia sẻ.
 
@@ -109,6 +114,7 @@ Lệnh `npm run build` xuất ra một file HTML duy nhất tại `dist/index.ht
 轻松分摊共同消费。本地优先、支持三语（EN / VI / 中文）、最少转账次数、实时汇率换算、收据生成、只读分享链接以及 VietQR / 国际付款码。
 
 👉 **立即体验：** https://evenly-smoky.vercel.app/
+📱 **下载 Android APK：** https://github.com/HoldMyMind/evenly/releases/latest
 
 无需注册账号。除非你主动导出或分享，所有账单数据仅保存在你的本地浏览器中。
 
