@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.evenly_smoky.twa",
+        "sha256_cert_fingerprints": ["4A:FC:F1:DD:AC:17:30:2D:25:18:EE:DD:20:A9:5F:5F:E9:E7:B0:61:22:6F:02:B8:7D:58:41:0E:77:FE:5E:1A"]
+      }
+    }]
