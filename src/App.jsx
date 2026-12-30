@@ -274,7 +274,7 @@ export default function App() {
     .sort((a, b) => (b.days ?? -1) - (a.days ?? -1));
 
   const who = Object.fromEntries(bill.members.map(m => [m.id, m.name]));
-  const cur = form.cur || s.currency;
+  const cur = form.cur || s.lastCur || s.currency;
   const payer = who[form.payer] ? form.payer : bill.members[0]?.id;
   const money = (v, c) => fmtMoney(v, c, s.lang);
 
@@ -432,7 +432,8 @@ export default function App() {
     }
     const payload = { id: editingId || uid(), name: form.name.trim(), place: form.place.trim(), date: form.date, amount, cur, payer, shares, ...(custom ? { custom } : {}), ...(items ? { items } : {}) };
     edit({ expenses: editingId ? bill.expenses.map(o => o.id === editingId ? payload : o) : [...bill.expenses, payload] });
-    setEditingId(null); setForm(emptyForm()); setError(""); setFxNote(""); fxAnchorRef.current = null;
+    set({ lastCur: cur });
+    setEditingId(null); setForm({ ...emptyForm(), cur }); setError(""); setFxNote(""); fxAnchorRef.current = null;
   };
   const removePerson = id => bill.expenses.some(x => x.payer === id || x.shares.includes(id))
     ? setError(T("This person is in an expense. Remove that expense first.", "Người này đang có trong khoản chi. Hãy xóa khoản đó trước."))
@@ -760,16 +761,16 @@ export default function App() {
                 </div>
                 {form.mode === "equal" && <div className="flex flex-wrap gap-3">{bill.members.map(m => <label key={m.id} className="flex items-center gap-1.5 text-sm"><input type="checkbox" className="accent-[var(--accent)]" checked={!form.skip.includes(m.id)} onChange={() => setForm({ ...form, skip: form.skip.includes(m.id) ? form.skip.filter(i => i !== m.id) : [...form.skip, m.id] })} />{m.name}</label>)}</div>}
                 {form.mode === "custom" && <div className="space-y-2">
-                  {bill.members.map(m => <div key={m.id} className="flex items-center gap-2"><span className="w-24 truncate text-sm font-medium">{m.name}</span><input className="field flex-1 !py-1.5 text-sm tabular-nums" inputMode="decimal" placeholder="0" value={form.custom?.[m.id] || ""} onChange={e => { fxAnchorRef.current = null; setForm(f => ({ ...f, custom: { ...(f.custom || {}), [m.id]: e.target.value.replace(/[^\d.,]/g, "") } })); }} /></div>)}
+                  {bill.members.map(m => <div key={m.id} className="flex items-center gap-2"><span className="w-24 flex-none truncate text-sm font-medium">{m.name}</span><input className="field min-w-0 flex-1 !py-1.5 text-sm tabular-nums" inputMode="decimal" placeholder="0" value={form.custom?.[m.id] || ""} onChange={e => { fxAnchorRef.current = null; setForm(f => ({ ...f, custom: { ...(f.custom || {}), [m.id]: e.target.value.replace(/[^\d.,]/g, "") } })); }} /></div>)}
                   {enteredMinor > 0 && splitDiff > 0 && <div className="diff-warn"><span>{T("Unassigned", "Chưa chia")}: <b>{money(splitDiff, cur)}</b></span><button type="button" className="font-semibold underline" onClick={fillRemaining}>{T("Split remaining", "Chia phần dư")}</button></div>}
                   {enteredMinor > 0 && splitDiff < 0 && <div className="diff-over"><span>{T("Over by", "Dư ra")}: <b>{money(-splitDiff, cur)}</b></span></div>}
                 </div>}
                 {form.mode === "items" && <div className="space-y-2">
                   {(form.items || []).map(it => <div key={it.id} className="item-box">
                     <div className="flex items-center gap-2">
-                      <input className="field flex-1 !py-1.5 text-sm" placeholder={T("Item name", "Tên món")} value={it.name} onChange={e => setForm(f => ({ ...f, items: f.items.map(o => o.id === it.id ? { ...o, name: e.target.value } : o) }))} />
-                      <input className="field w-28 flex-none !py-1.5 text-sm tabular-nums" inputMode="decimal" placeholder={T("Price", "Giá")} value={it.amount} onChange={e => { fxAnchorRef.current = null; setForm(f => ({ ...f, items: f.items.map(o => o.id === it.id ? { ...o, amount: e.target.value.replace(/[^\d.,]/g, "") } : o) })); }} />
-                      <button type="button" className="x" aria-label={T("Remove item", "Xóa món")} onClick={() => setForm(f => ({ ...f, items: f.items.filter(o => o.id !== it.id) }))}><X size={12} strokeWidth={2.6} /></button>
+                      <input className="field min-w-0 flex-1 !py-1.5 text-sm" placeholder={T("Item name", "Tên món")} value={it.name} onChange={e => setForm(f => ({ ...f, items: f.items.map(o => o.id === it.id ? { ...o, name: e.target.value } : o) }))} />
+                      <input className="field !w-28 flex-none !py-1.5 text-sm tabular-nums" inputMode="decimal" placeholder={T("Price", "Giá")} value={it.amount} onChange={e => { fxAnchorRef.current = null; setForm(f => ({ ...f, items: f.items.map(o => o.id === it.id ? { ...o, amount: e.target.value.replace(/[^\d.,]/g, "") } : o) })); }} />
+                      <button type="button" className="x flex-none" aria-label={T("Remove item", "Xóa món")} onClick={() => setForm(f => ({ ...f, items: f.items.filter(o => o.id !== it.id) }))}><X size={12} strokeWidth={2.6} /></button>
                     </div>
                     <div className="flex flex-wrap gap-1.5">{bill.members.map(m => { const on = (it.shares || []).includes(m.id); return <button key={m.id} type="button" onClick={() => setForm(f => ({ ...f, items: f.items.map(o => o.id === it.id ? { ...o, shares: on ? o.shares.filter(i => i !== m.id) : [...o.shares, m.id] } : o) }))} className={`share-chip ${on ? "on" : ""}`}>{m.name}</button>; })}</div>
                   </div>)}
@@ -903,7 +904,7 @@ export default function App() {
           </div>
           <div className="space-y-1.5">
             <span className="block text-[11px] font-bold uppercase tracking-wide text-muted">{T("Default currency", "Tiền tệ mặc định")}</span>
-            {curSelect(s.currency, c => { set({ currency: c }); setForm(f => ({ ...f, cur: null })); })}
+            {curSelect(s.currency, c => { set({ currency: c, lastCur: null }); setForm(f => ({ ...f, cur: null })); })}
           </div>
         </div>
         <div className="space-y-0.5 border-t border-line pt-3">
