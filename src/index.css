@@ -31,7 +31,7 @@
   color-scheme: dark;
 }
 
-/* Pearl — Warm porcelain silk, champagne light & delicate architectural linen grid (zero blur cost) */
+/* Pearl - Warm porcelain silk, champagne light & delicate architectural linen grid (zero blur cost) */
 [data-theme="pearl"] {
   --bg: #f5efe4;
   --surface: #fffdf8;
@@ -59,7 +59,7 @@
   background-size: 36px 36px, 36px 36px, auto, auto, auto, auto;
 }
 
-/* Obsidian — Velvet twilight slate, refined violet/cyan aurora & subtle dot matrix (zero blur cost) */
+/* Obsidian - Velvet twilight slate, refined violet/cyan aurora & subtle dot matrix (zero blur cost) */
 [data-theme="obsidian"] {
   --bg: #070811;
   --surface: #111424;

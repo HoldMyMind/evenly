@@ -26,11 +26,11 @@
 
 ## English
 
-Split shared expenses effortlessly — local-first, multilingual (EN / VI / 中文), minimal transfers, live exchange rates, receipts, read-only share links, and VietQR / international payment QR codes.
+Split shared expenses effortlessly. Local-first, multilingual (EN / VI / 中文), minimal transfers, live exchange rates, receipts, read-only share links, and VietQR / international payment QR codes.
 
 👉 **Try Evenly now:** https://evenly-smoky.vercel.app/
 
-No sign-up required — all bills stay locally in your browser unless you export or share them.
+No sign-up required. All bills stay locally in your browser unless you export or share them.
 
 ### Features
 
@@ -47,8 +47,8 @@ No sign-up required — all bills stay locally in your browser unless you export
 
 ### Status & Roadmap
 
-- **v1.0 (Live on Vercel)** — Core expense splitting, live FX, receipts, share links, Pending view, VietQR & international QR, EN/VI/中文.
-- **Planned** — PWA offline install, Android app (Capacitor / TWA), optional cloud account backup (Supabase), and supporter key verification for `Pearl` & `Obsidian`.
+- **v1.0 (Live on Vercel):** Core expense splitting, live FX, receipts, share links, Pending view, VietQR & international QR, EN/VI/中文.
+- **Planned:** PWA offline install, Android app (Capacitor / TWA), optional cloud account backup (Supabase), and supporter key verification for `Pearl` & `Obsidian`.
 
 ### Development
 
@@ -66,11 +66,11 @@ npm run build
 
 ## Tiếng Việt
 
-Chia chi phí chung gọn gàng — ưu tiên lưu trên máy (local-first), hỗ trợ 3 ngôn ngữ (EN / VI / 中文), tối ưu số lần chuyển tiền, đổi tỷ giá thực tế, xuất hóa đơn ảnh/PDF, link chia sẻ chỉ-xem và mã VietQR / QR quốc tế.
+Chia chi phí chung gọn gàng. Ưu tiên lưu trên máy (local-first), hỗ trợ 3 ngôn ngữ (EN / VI / 中文), tối ưu số lần chuyển tiền, đổi tỷ giá thực tế, xuất hóa đơn ảnh/PDF, link chia sẻ chỉ-xem và mã VietQR / QR quốc tế.
 
 👉 **Dùng thử ngay:** https://evenly-smoky.vercel.app/
 
-Không cần đăng ký tài khoản — mọi hóa đơn được lưu ngay trên trình duyệt của bạn, trừ khi bạn tự xuất file hoặc chia sẻ.
+Không cần đăng ký tài khoản. Mọi hóa đơn được lưu ngay trên trình duyệt của bạn, trừ khi bạn tự xuất file hoặc chia sẻ.
 
 ### Tính năng nổi bật
 
@@ -87,8 +87,8 @@ Không cần đăng ký tài khoản — mọi hóa đơn được lưu ngay tr�
 
 ### Trạng thái & Lộ trình
 
-- **v1.0 (Đang chạy trên Vercel)** — Chia tiền 3 chế độ, tỷ giá trực tiếp, xuất hóa đơn ảnh/PDF, link chia sẻ, mục Chờ thanh toán, VietQR & QR quốc tế, EN/VI/中文.
-- **Dự kiến** — Cài đặt PWA offline, app Android (PWABuilder / Capacitor), tài khoản sao lưu đám mây (Supabase) và hệ thống key mở khóa cho `Pearl` & `Obsidian`.
+- **v1.0 (Đang chạy trên Vercel):** Chia tiền 3 chế độ, tỷ giá trực tiếp, xuất hóa đơn ảnh/PDF, link chia sẻ, mục Chờ thanh toán, VietQR & QR quốc tế, EN/VI/中文.
+- **Dự kiến:** Cài đặt PWA offline, app Android (PWABuilder / Capacitor), tài khoản sao lưu đám mây (Supabase) và hệ thống key mở khóa cho `Pearl` & `Obsidian`.
 
 ### Chạy local
 
@@ -106,11 +106,11 @@ Lệnh `npm run build` xuất ra một file HTML duy nhất tại `dist/index.ht
 
 ## 中文
 
-轻松分摊共同消费 —— 本地优先、支持三语（EN / VI / 中文）、最少转账次数、实时汇率换算、收据生成、只读分享链接以及 VietQR / 国际付款码。
+轻松分摊共同消费。本地优先、支持三语（EN / VI / 中文）、最少转账次数、实时汇率换算、收据生成、只读分享链接以及 VietQR / 国际付款码。
 
 👉 **立即体验：** https://evenly-smoky.vercel.app/
 
-无需注册账号 —— 除非你主动导出或分享，所有账单数据仅保存在你的本地浏览器中。
+无需注册账号。除非你主动导出或分享，所有账单数据仅保存在你的本地浏览器中。
 
 ### 核心功能
 
@@ -127,8 +127,8 @@ Lệnh `npm run build` xuất ra một file HTML duy nhất tại `dist/index.ht
 
 ### 状态与路线图
 
-- **v1.0（已部署至 Vercel）** — 三种分摊模式、实时汇率、收据导出、只读分享、待结算视图、VietQR 与国际付款码、EN/VI/中文。
-- **计划中** — PWA 离线安装、Android 应用（PWABuilder / Capacitor）、可选云端备份账号（Supabase），以及 `Pearl` 与 `Obsidian` 主题兑换码系统。
+- **v1.0（已部署至 Vercel）：** 三种分摊模式、实时汇率、收据导出、只读分享、待结算视图、VietQR 与国际付款码、EN/VI/中文。
+- **计划中：** PWA 离线安装、Android 应用（PWABuilder / Capacitor）、可选云端备份账号（Supabase），以及 `Pearl` 与 `Obsidian` 主题兑换码系统。
 
 ### 本地开发
 

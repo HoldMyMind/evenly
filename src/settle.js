@@ -1,5 +1,5 @@
 // Fewest transfers: split balances into zero-sum groups, then greedily match within each.
-// All amounts are integer minor units (e.g. whole VND, USD cents) — never fractional VND.
+// All amounts are integer minor units (e.g. whole VND, USD cents), never fractional VND.
 function greedy(list) {
   const owe = list.filter(p => p.v < 0).map(p => ({ id: p.id, v: -p.v }));
   const get = list.filter(p => p.v > 0).map(p => ({ ...p }));

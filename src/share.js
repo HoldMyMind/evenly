@@ -1,5 +1,5 @@
 // URL-hash share encoder/decoder (zero backend).
-// IMPORTANT: Never include `paid` status in shared links — friends should not see who paid or hasn't.
+// IMPORTANT: Never include `paid` status in shared links. Friends should not see who paid or hasn't.
 const b64u = bytes => {
   let s = "";
   for (let i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);

@@ -72,7 +72,7 @@ export function Select({ value, onChange, options, label, className = "" }) {
   </div>;
 }
 
-// All 7 themes laid out identically — no flashy "PRO" label or separate row.
+// All 7 themes laid out identically, no flashy "PRO" label or separate row.
 // Locked supporter themes simply show a subtle lock icon and trigger the calm Donate modal.
 export const ThemePick = ({ value, onChange, onLocked, unlocked = false }) => <div className="grid grid-cols-4 gap-2">
   {THEMES.map(t => {
@@ -209,7 +209,7 @@ export function PlacePick({ value, onChange, lang }) {
         <MapPin size={14} className="mt-0.5 flex-none self-start text-accent" />
         <span className="min-w-0 flex-1"><span className="block truncate font-medium">{it.title}</span>{it.sub && <span className="block truncate text-xs font-normal text-muted">{it.sub}</span>}</span>
       </button>)}
-      {!loading && !items.length && <p className="px-3 py-2 text-xs text-muted">{tr(lang, "No suggestions — you can still keep your text.", "Chưa có gợi ý — vẫn lưu được tên bạn nhập.")}</p>}
+      {!loading && !items.length && <p className="px-3 py-2 text-xs text-muted">{tr(lang, "No suggestions, you can still keep your text.", "Chưa có gợi ý, vẫn lưu được tên bạn nhập.")}</p>}
     </div>}
   </div>;
 }

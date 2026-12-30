@@ -321,7 +321,7 @@ export default function App() {
     }
     const rate = getRate(data?.rates, anchor.cur, nextCur);
     if (!rate) {
-      setFxNote(T("Rate unavailable — kept original amount.", "Chưa lấy được tỷ giá — giữ nguyên số tiền."));
+      setFxNote(T("Rate unavailable, kept original amount.", "Chưa lấy được tỷ giá, giữ nguyên số tiền."));
       setForm(f => ({ ...f, cur: nextCur }));
       return;
     }
@@ -869,7 +869,7 @@ export default function App() {
         T("Add each expense with optional date, place & live currency conversion. Split equally, by custom amounts (shows unassigned or over amount), or by individual items.", "Thêm từng khoản chi (kèm ngày, địa điểm & đổi tiền trực tiếp). Chọn 1 trong 3 cách chia: Đều, Tùy chỉnh (tự báo chưa chia/dư ra), hoặc Theo món."),
         T("Tap the pencil icon on any expense to edit details, price, place or split anytime.", "Bấm biểu tượng cây bút trên khoản chi để sửa lại tên, giá, địa điểm hoặc cách chia bất cứ lúc nào."),
         T("Mark transfers as Paid locally (even cash payments), check the Pending tab for unpaid bills, and generate a clean Receipt image or PDF to share with your group.", "Đánh dấu Đã trả ngay trên máy (kể cả tiền mặt), xem tab Chờ thanh toán để gom các hóa đơn chưa trả, và tạo Hóa đơn tổng hợp dạng ảnh/PDF gửi cho nhóm."),
-        T("Tap Share to create a read-only link (or iframe embed) for friends to tap their name and scan QR. Payment status stays hidden. Use .evl export/import for editing or backup.", "Bấm Chia sẻ để tạo link chỉ-xem (hoặc mã nhúng iframe) cho bạn bè bấm tên quét QR — trạng thái đã trả vẫn ẩn. File .evl dùng để soạn thảo/sao lưu."),
+        T("Tap Share to create a read-only link (or iframe embed) for friends to tap their name and scan QR. Payment status stays hidden. Use .evl export/import for editing or backup.", "Bấm Chia sẻ để tạo link chỉ-xem (hoặc mã nhúng iframe) cho bạn bè bấm tên quét QR. Trạng thái đã trả vẫn ẩn. File .evl dùng để soạn thảo/sao lưu."),
       ].map(t => <li key={t}>{t}</li>)}</ol>
       <button type="button" className="btn mt-4 w-full" onClick={() => { setModal(null); set({ seen: true }); }}>{T("Get started", "Bắt đầu")}</button>
     </Modal>}

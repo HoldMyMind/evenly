@@ -115,7 +115,7 @@ export function ShareView({ data, onExit }) {
                         <img src={pay.src} alt="QR" className="qr-img" />
                         {pay.link && <a href={pay.link} target="_blank" rel="noopener noreferrer" className="qr-link-btn"><ExternalLink size={14} />{T("Open payment link", "Mở link thanh toán")}</a>}
                         <button type="button" className="btn flex w-full items-center justify-center gap-2" onClick={() => saveQr(pay.src, pay.dl)}><Download size={16} />{T("Download QR", "Tải mã QR")}</button>
-                      </> : <p className="rounded-xl bg-soft/60 px-3 py-2 text-xs text-muted">{T("No QR account attached for this recipient — please contact the person who shared this link.", "Người nhận chưa gắn tài khoản QR — vui lòng liên hệ người đã chia sẻ link.")}</p>}
+                      </> : <p className="rounded-xl bg-soft/60 px-3 py-2 text-xs text-muted">{T("No QR account attached for this recipient. Please contact the person who shared this link.", "Người nhận chưa gắn tài khoản QR. Vui lòng liên hệ người đã chia sẻ link.")}</p>}
                     </div>;
                   })}
                 </div>}
